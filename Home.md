@@ -20,7 +20,7 @@ Tout d'abord vous devez créer un Matériel, type http/https poller.
 * ContentType : application/json
 * Headers : (laissez vide)
 * URL : http://192.168.1.24/status (cela ne sert à rien mais il faut quand même rentrer une ip, autant que ca soit celui du shelly)
-* Commande : (laissez vide)
+* Commande : shelly1PM.lua
 * Rafraichir : 5 (ce sont des secondes, Domoticz appelera le script toutes les 5 secondes, donc update de l'affichage en fonction du réglage)
 * Identifiant : (aucun)
 * Mot de passe : (aucun)
